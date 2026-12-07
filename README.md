@@ -8,4 +8,4 @@ Dominated deploys are dropped, and drill-down detail is kept for the on-frontier
 operating points. Dark/light toggle, per-metric small multiples, and a sortable
 summary table with p50/p99 latency.
 
-Live: https://cemigo114.github.io/interactivity-vs-throughput/
+Live: https://cemigo114.github.io/llm-d-wide-ep-dashboards/
